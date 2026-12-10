@@ -2,8 +2,8 @@
 
 Native macOS GPU droplet built for 360 panoramic photographers and virtual tour creators. Converts full-resolution 2:1 equirectangular panoramas to cubefaces and back with maximum sharpness, color accuracy, and speed.
 
-![Main Window](screenshots/main.png)
-![Batch Processing](screenshots/processing.png)
+<img width="532" height="658" alt="screen1" src="https://github.com/user-attachments/assets/5143b287-6803-44e2-82a5-9de4340d98a8" />
+<img width="532" height="658" alt="screen2" src="https://github.com/user-attachments/assets/baf125e9-d720-411a-9035-1bf3288071a9" />
 
 ## Features
 
