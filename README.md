@@ -43,4 +43,4 @@ xattr -cr /path/to/CubeConverter.app
 
 ## License
 
-MIT License - Copyright (c) 2026 [FOTO360](https://foto360.pl)
+MIT License - Copyright (c) 2026 FOTO360
